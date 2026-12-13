@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "legendaryssj",
+  "version": "${version}",
+  "name": "Legendary Super Saiyan",
+  "description": "Pulsa V para transformarte en Super Saiyajin Legendario con cinemática épica.",
+  "authors": ["Tú"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.legendaryssj.LegendarySSJ"],
+    "client": ["com.legendaryssj.client.LegendarySSJClient"]
+  },
+  "mixins": ["legendaryssj.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
